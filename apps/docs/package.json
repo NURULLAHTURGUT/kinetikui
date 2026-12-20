@@ -12,21 +12,21 @@
     "typecheck": "tsx ../../scripts/build-docs.ts && next typegen --webpack && tsc --noEmit"
   },
   "dependencies": {
-    "@fontsource-variable/geist": "5.3.0",
-    "@fontsource-variable/geist-mono": "5.3.0",
+    "@fontsource-variable/geist": "5.3.1",
+    "@fontsource-variable/geist-mono": "5.3.1",
     "@kinetik/registry": "workspace:*",
-    "marked": "^18.1.1",
-    "next": "16.4.1",
+    "marked": "^18.4.2",
+    "next": "16.5.3",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-native-svg": "15.15.4",
     "react-native-web": "^0.21.4",
-    "shiki": "^4.5.0"
+    "shiki": "^4.6.1"
   },
   "devDependencies": {
     "@types/react": "~19.2.2",
     "@types/react-dom": "^19.2.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3"
   }
 }
